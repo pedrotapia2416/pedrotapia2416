@@ -13,11 +13,11 @@ Más de 8 años construyendo software en producción para el sector público y e
 - **[peterdobash](https://github.com/pedrotapia2416/peterdobash)**: sitio profesional con React, TypeScript y Vite, con SEO y prerender estático.
 
 ## Stack
-**IA:** Amazon Bedrock (Claude, Nova) · OpenAI · Gemini · LangGraph · LangChain · RAG · pgvector
-**Backend:** Python · FastAPI · Node.js · NestJS · PostgreSQL · MongoDB
-**Frontend:** React · TypeScript · Next.js · Vue/Nuxt · Tailwind
-**Cloud/DevOps:** AWS (Lambda, S3, SQS, API Gateway, IAM, Amplify) · Docker · GitHub Actions · CI/CD
-**Web3:** Solidity · Polygon
+- **IA:** Amazon Bedrock (Claude, Nova) · OpenAI · Gemini · LangGraph · LangChain · RAG · pgvector
+- **Backend:** Python · FastAPI · Node.js · NestJS · PostgreSQL · MongoDB
+- **Frontend:** React · TypeScript · Next.js · Vue/Nuxt · Tailwind
+- **Cloud/DevOps:** AWS (Lambda, S3, SQS, API Gateway, IAM, Amplify) · Docker · GitHub Actions · CI/CD
+- **Web3:** Solidity · Polygon
 
 ## Reconocimientos
 🏆 Ganador del reto de innovación de la Municipalidad de Córdoba (2023)
