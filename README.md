@@ -1,6 +1,7 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=170&section=header&text=Pedro%20Nicol%C3%A1s%20Tapia&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20%26%20AI%20Engineer%20%C2%B7%20Agentes%20%C2%B7%20RAG%20%C2%B7%20AWS&descSize=17&descAlignY=60" alt="header"/>
+<h1>Pedro Nicolás Tapia</h1>
+<h3>Full Stack &amp; AI Engineer · Agentes · RAG · AWS</h3>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-pedro--nicolas--tapia--it-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/pedro-nicolas-tapia-it)
 [![MyPressKIT](https://img.shields.io/badge/MyPressKIT-mypresskit.music-7C3AED?style=for-the-badge&logo=spotify&logoColor=white)](https://mypresskit.music)
@@ -111,4 +112,3 @@ Backend NestJS con arquitectura hexagonal, auth, roles y documentación Swagger.
 ## 📫 Hablemos
 Si buscás a alguien que lleve un producto de IA desde la arquitectura hasta producción, escribime por [LinkedIn](https://linkedin.com/in/pedro-nicolas-tapia-it) o a [pedrotapia2416@gmail.com](mailto:pedrotapia2416@gmail.com).
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=90&section=footer" width="100%" alt="footer"/>
